@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SBM Farming - Where Quality Gets A Name</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .page { display: none; }
+        .page.active { display: block; }
+        .hover-scale:hover { transform: scale(1.05); transition: transform 0.3s; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="bg-green-800 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-3">
+<img src="images/SBM LOGO.jpg"
+     alt="SBM LOGO"
+     class="h-16 w-16 rounded-full object-cover bg-white p-1">
+
+                    <div>
+                        <div class="text-2xl font-bold">SBM FARMING</div>
+                        <div class="text-xs">WHERE QUALITY GETS A NAME</div>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex space-x-6">
+                    <button onclick="showPage('home')" class="nav-btn hover:text-green-300 font-semibold">Home</button>
+                    <button onclick="showPage('about')" class="nav-btn hover:text-green-300 font-semibold">About Us</button>
+                    <button onclick="showPage('gallery')" class="nav-btn hover:text-green-300 font-semibold">Gallery</button>
+                    <button onclick="showPage('order')" class="nav-btn hover:text-green-300 font-semibold">Order Now</button>
+                </div>
+
+                <button onclick="toggleMenu()" class="md:hidden">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="mobileMenu" class="hidden md:hidden pb-4 space-y-2">
+                <button onclick="showPage('home'); toggleMenu()" class="block w-full text-left py-2 hover:text-green-300">Home</button>
+                <button onclick="showPage('about'); toggleMenu()" class="block w-full text-left py-2 hover:text-green-300">About Us</button>
+                <button onclick="showPage('gallery'); toggleMenu()" class="block w-full text-left py-2 hover:text-green-300">Gallery</button>
+                <button onclick="showPage('order'); toggleMenu()" class="block w-full text-left py-2 hover:text-green-300">Order Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page active">
+        <div class="bg-green-700 text-white py-20">
+            <div class="max-w-7xl mx-auto px-4 text-center">
+<img src="images/SBM LOGO.jpg"
+     alt="SBM LOGO"
+     class="h-32 w-32 mx-auto mb-6 bg-white rounded-lg p-2 object-cover">
+
+                <h1 class="text-5xl font-bold mb-4">SBM LIVESTOCK SALES</h1>
+                <p class="text-xl mb-2">Cultivating your farming experience, with no compromise</p>
+                <p class="text-lg mb-8">SBM farming seeks to enrich your farming journey with the ease and comfort we offer within our services.</p>
+                <button onclick="showPage('order')" class="bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-full text-lg font-semibold hover-scale">
+                    Contact for Quote and Delivery
+                </button>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-16">
+            <h2 class="text-4xl font-bold text-center text-green-800 mb-12">OUR OFFERINGS INCLUDE:</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- GOATS -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition">
+                    <div class="grid grid-cols-2 gap-1">
+                        <img src="images/GOATS PICTURES.jpg" alt="GOATS PICTURES" class="w-full h-48 object-cover">
+                        <img src="images/PERSON WITH GOAT.jpg" alt="PERSON WITH GOAT" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-green-800 mb-4 text-center">🐐 GOATS</h3>
+                        <div class="space-y-2">
+                            <p class="flex justify-between"><strong>Inkhabi Ibhokwe[Goat - Male]:</strong> <span>R2,700 - R3,500</span></p>
+                            <p class="flex justify-between"><strong>Imazi Ibhokwe[Goat - Female]:</strong> <span>R2,200 - R2,800</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SHEEP -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition">
+                    <img src="images/SHEEP.jpg" alt="Sheep" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-green-800 mb-4 text-center">🐑 SHEEP</h3>
+                        <div class="space-y-2">
+                            <p class="flex justify-between"><strong>Inkabi yeGusha[Sheep - Male]:</strong> <span>R2,700 - R2,900</span></p>
+                   <p class="flex justify-between items-center whitespace-nowrap">
+    <strong>Imazi yeGusha [Sheep - Female]:</strong>
+    <span>R2,400 - R2,600</span>
+</p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COWS -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition">
+                    <div class="h-48 bg-gradient-to-br from-amber-100 to-amber-200 flex items-center justify-center">
+                        <div class="text-9xl">🐄</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-green-800 mb-4 text-center">COWS</h3>
+                        <p class="text-gray-600 text-center">Premium quality cattle available</p>
+                        <p class="text-sm text-gray-500 mt-2 text-center font-semibold">Contact us for pricing</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-green-100 rounded-lg p-8 text-center border-2 border-green-300">
+                <p class="text-lg text-gray-700 mb-4">
+                    SBM livestock sales, providing you with premium quality animals (goats, sheep and cows, both breeding and slaughter stock) set to your specifications along with safe and reliable transportation and economical prices.
+                </p>
+                <p class="text-2xl font-bold text-green-800 italic">Nibeka ithemba lenu kuthi</p>
+                <p class="text-sm text-gray-600 mt-2">(Place your trust with us)</p>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="bg-green-800 text-white py-12">
+            <div class="max-w-7xl mx-auto px-4">
+                <h3 class="text-3xl font-bold text-center mb-8">Contact Us</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-green-700 p-6 rounded-lg text-center hover:bg-green-600 transition">
+                        <p class="text-4xl mb-2">📞</p>
+                        <p class="font-semibold text-lg">Mr. Soyama Matshoba</p>
+                        <a href="tel:0672823838" class="text-xl hover:text-green-300">067 282 3838</a>
+                    </div>
+                    <div class="bg-green-700 p-6 rounded-lg text-center hover:bg-green-600 transition">
+                        <p class="text-4xl mb-2">📞</p>
+                        <p class="font-semibold text-lg">Mr. Loyiso Bambatha</p>
+                        <a href="tel:0722514433" class="text-xl hover:text-green-300">072 251 4433</a>
+                    </div>
+                    <div class="bg-green-700 p-6 rounded-lg text-center hover:bg-green-600 transition">
+                        <p class="text-4xl mb-2">📞</p>
+                        <p class="font-semibold text-lg">Mr. Sibabalwe Bosa Matshoba</p>
+                        <a href="tel:0735901123" class="text-xl hover:text-green-300">073 590 1123</a>
+                    </div>
+                </div>
+                <div class="text-center mt-8 space-y-3">
+                    <div class="flex items-center justify-center flex-wrap">
+                        <p class="text-2xl mr-2">✉️</p>
+                        <div class="space-x-4">
+                            <a href="mailto:Soyamaben@icloud.com" class="hover:text-green-300 underline">Soyamaben@icloud.com</a>
+                            <span>|</span>
+                            <a href="mailto:Davidbosa23@gmail.com" class="hover:text-green-300 underline">Davidbosa23@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-center">
+                        <p class="text-2xl mr-2">📍</p>
+                        <p class="text-lg">Eastern Cape, Queenstown (Komani)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT PAGE -->
+    <div id="about" class="page">
+        <div class="max-w-4xl mx-auto px-4 py-12">
+            <h1 class="text-4xl font-bold text-green-800 mb-8 text-center">About SBM Farming</h1>
+            
+            <div class="bg-white rounded-lg shadow-lg p-8 space-y-6">
+                <div class="text-center mb-8">
+                  <img src="images/SBM LOGO.jpg" 
+     alt="SBM Logo" 
+     class="h-24 w-24 mx-auto mb-4 bg-green-800 rounded-lg object-cover">
+
+                    <h2 class="text-2xl font-bold text-green-700 mb-2">WHERE QUALITY GETS A NAME!</h2>
+                    <p class="text-xl text-gray-600">DEDICATED TO PRODUCING THE BEST</p>
+                </div>
+
+<div class="flex flex-col items-center mb-8">
+    <img src="images/BROTHERS.jpg" 
+         alt="BROTHERS" 
+         class="rounded-lg shadow-md w-full max-w-lg">
+    <p class="mt-4 text-center text-green-800 font-bold text-lg">SBM FARMING TEAM</p>
+</div>
+
+
+                <div class="space-y-4 text-gray-700 leading-relaxed">
+                    <p>
+                        SBM Farming is an agricultural company offering livestock sales based in the Eastern Cape, established on <strong>1 November 2020</strong> by <strong>Sibabalwe Bosa Matshoba</strong> and <strong>Soyama Benjamin Matshoba</strong>. Through mentorship and hands-on experience from a young age, they have fostered a deep love for agriculture and an undying passion for livestock. It is their shared dreams and passion for agriculture that brought this company into reality.
+                    </p>
+
+                    <p>
+                        The co-founders bring complementary strengths to SBM Farming. Their combined dedication is an indication of the success to come in the future of the company.
+                    </p>
+
+                    <p>
+                        The founders seek to develop the agriculture of their hometown and province by applying best practices and maintaining the highest livestock quality standards. Genetic improvement is a core passion, and they believe that genetic improvement in the herds of black farmers can lead to more successful and sustainable farming operations.
+                    </p>
+
+                    <p>
+                        The company is in its exciting early stages, but with their hard work, dedication, and the support of the community, their dreams and objectives have a promising future.
+                    </p>
+
+                    <p>
+                        SBM Farming aims to expand operations and scale up to meet the growing demand in the livestock sector, while maintaining their commitment to quality and customer satisfaction.
+                    </p>
+
+                    <p>
+                        The company is co-owned by <strong>Mr. Sibabalwe Bosa Matshoba</strong> and <strong>Mr. Soyama Benjamin Matshoba</strong>, mentored by <strong>Mr. Loyiso Jethro Bambatha</strong>. They have the support and assistance from individuals who share their vision and have made it their goal to help see their dreams materialize. Their combined knowledge and passion for agriculture position SBM Farming as a trusted name in livestock sales.
+                    </p>
+                </div>
+
+                <div class="bg-green-50 p-6 rounded-lg mt-8 border-2 border-green-200">
+                    <h3 class="text-2xl font-bold text-green-800 mb-4">Our Services</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2 text-xl">✓</span>
+                            <span><strong>Livestock Sales:</strong> Sheep, cows, and goats available through auction and farm sales to buyers interested in both commercial stock and stud animals</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2 text-xl">✓</span>
+                            <span><strong>Livestock Consultation:</strong> Platform to communicate with SBM farming representatives on day-to-day farm emergencies</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2 text-xl">✓</span>
+                            <span><strong>Auctioneering:</strong> Professional auctioneering services for livestock sales</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-600 mr-2 text-xl">✓</span>
+                            <span><strong>Farm Visits:</strong> Selection and medical services offered by the company</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="text-center mt-8 p-6 bg-green-800 text-white rounded-lg">
+                    <p class="text-lg">
+                        There are many things planned by the founders of SBM farming in efforts to develop and uplift the agriculture of rural Eastern Cape. The goal is to provide the best, and it starts with SBM farming.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GALLERY PAGE -->
+    <div id="gallery" class="page">
+        <div class="max-w-7xl mx-auto px-4 py-12">
+            <h1 class="text-4xl font-bold text-green-800 mb-4 text-center">Our Livestock Gallery</h1>
+            <p class="text-center text-gray-600 mb-12">See the quality animals we offer</p>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition">
+                    <img src="images/GOATS PICTURES.jpg" alt=" Goats pictures" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-green-800 mb-2">🐐 Premium Goats</h3>
+                        <p class="text-gray-600">Healthy breeding and slaughter stock</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition">
+                    <img src="images/PERSON WITH GOAT.jpg" alt="person with goat" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-green-800 mb-2">🐐 Quality Handling</h3>
+                        <p class="text-gray-600">Professional care for all our livestock</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition">
+                    <img src="images/SHEEP.jpg" alt=" Sheep" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-green-800 mb-2">🐑 Premium Sheep</h3>
+                        <p class="text-gray-600">Excellent meat and wool production</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition">
+                    <img src="images/BROTHERS.jpg" alt="BROTHERS" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-green-800 mb-2">👥 Our Team</h3>
+                        <p class="text-gray-600">Dedicated to excellence and quality</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition">
+    <img src="images/SBM LOGO.jpg" 
+         alt="SBM Logo" 
+         class="w-full h-64 object-cover bg-gray-100">
+    <div class="p-4">
+        <h3 class="text-xl font-bold text-green-800 mb-2">SBM Farming</h3>
+        <p class="text-gray-600">Where Quality Gets A Name - Est. 2020</p>
+    </div>
+</div>
+
+            </div>
+
+            <div class="mt-12 text-center">
+                <button onclick="showPage('order')" class="bg-green-700 hover:bg-green-800 text-white px-8 py-4 rounded-lg text-lg font-semibold hover-scale">
+                    Interested? Contact Us Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ORDER PAGE -->
+    <div id="order" class="page">
+        <div class="max-w-3xl mx-auto px-4 py-12">
+            <h1 class="text-4xl font-bold text-green-800 mb-4 text-center">Order Your Livestock</h1>
+            <p class="text-center text-gray-600 mb-8">Choose your preferred way to contact us</p>
+
+            <div id="successMessage" class="hidden bg-green-100 border-2 border-green-400 text-green-700 px-4 py-3 rounded mb-6 text-center">
+                <p class="font-bold text-lg">✓ Thank you!</p>
+                <p>Your order request has been received. We will contact you soon.</p>
+            </div>
+
+            <!-- Quick Contact Options -->
+<div class="bg-gradient-to-r from-green-700 to-green-900 text-white rounded-lg p-6 mb-8">
+    <h3 class="text-2xl font-bold text-center mb-4">📱 Quick Contact Options</h3>
+    <p class="text-center mb-4">Choose your preferred way to reach us:</p>
+    <div class="grid md:grid-cols-4 gap-4">
+
+        <a href="https://wa.me/27672823838?text=Hi%20SBM%20Farming!%20I'm%20interested%20in%20ordering%20livestock." 
+           target="_blank" 
+           class="bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-6 rounded-lg text-center transition transform hover:scale-105">
+            <div class="text-4xl mb-2">💬</div>
+            <div>WhatsApp Soyama</div>
+            <div class="text-sm">067 282 3838</div>
+        </a>
+
+        <a href="https://wa.me/27722514433?text=Hi%20SBM%20Farming!%20I'm%20interested%20in%20ordering%20livestock." 
+           target="_blank" 
+           class="bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-6 rounded-lg text-center transition transform hover:scale-105">
+            <div class="text-4xl mb-2">💬</div>
+            <div>WhatsApp Loyiso</div>
+            <div class="text-sm">072 251 4433</div>
+        </a>
+
+        <a href="https://wa.me/27735901123?text=Hi%20SBM%20Farming!%20I'm%20interested%20in%20ordering%20livestock." 
+           target="_blank" 
+           class="bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-6 rounded-lg text-center transition transform hover:scale-105">
+            <div class="text-4xl mb-2">💬</div>
+            <div>WhatsApp Sibabalwe</div>
+            <div class="text-sm">073 590 1123</div>
+        </a>
+
+        <a href="tel:0672823838" 
+           class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-4 px-6 rounded-lg text-center transition transform hover:scale-105">
+            <div class="text-4xl mb-2">📞</div>
+            <div>Call Us Now</div>
+            <div class="text-sm">Direct Phone</div>
+        </a>
+
+    </div>
+</div>
+
+
+            <!-- OR Divider -->
+            <div class="flex items-center my-8">
+                <div class="flex-1 border-t-2 border-gray-300"></div>
+                <div class="px-4 text-gray-600 font-semibold">OR FILL OUT THE FORM BELOW</div>
+                <div class="flex-1 border-t-2 border-gray-300"></div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-lg p-8 space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Full Name *</label>
+                        <input type="text" id="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Your full name">
+                    </div>
+
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Phone Number *</label>
+                        <input type="tel" id="phone" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Your phone number">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Email Address</label>
+                    <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Your email address">
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Livestock Type *</label>
+                        <select id="livestock" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+                            <option value="">Select type</option>
+                            <option value="Inkhabi Ibhokwe">🐐 Inkhabi Ibhokwe (Goat - Male)</option>
+                            <option value="Imazi Ibhokwe">🐐 Imazi Ibhokwe (Goat - Female)</option>
+                            <option value="Inkabi yeGusha">🐑 Inkabi yeGusha (Sheep - Male)</option>
+                            <option value="Imazi yeGusha">🐑 Imazi yeGusha (Sheep - Female)</option>
+                            <option value="Cows">🐄 Cows</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Quantity *</label>
+                        <input type="number" id="quantity" required min="1" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Number of animals">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Delivery Location *</label>
+                    <input type="text" id="location" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Where should we deliver?">
+                </div>
+
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Preferred Delivery Date</label>
+                    <input type="date" id="deliveryDate" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+                </div>
+
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Additional Information</label>
+                    <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500" placeholder="Any special requirements or questions?"></textarea>
+                </div>
+
+                <!-- Submit Options -->
+                <div class="space-y-4">
+                    <button onclick="submitViaWhatsApp()" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-lg hover-scale flex items-center justify-center">
+                        <span class="text-2xl mr-2">💬</span>
+                        Send via WhatsApp
+                    </button>
+                    
+                    <button onclick="submitViaEmail()" class="w-full bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 rounded-lg hover-scale flex items-center justify-center">
+                        <span class="text-2xl mr-2">📧</span>
+                        Send via Email
+                    </button>
+                </div>
+
+                <p class="text-sm text-gray-500 text-center">
+                    * Required fields. We will contact you within 24 hours to confirm your order and provide a quote.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-4">
+                <div class="inline-block bg-white text-gray-800 px-6 py-2 rounded-lg font-bold text-xl mb-2">
+                    SBM FARMING
+                </div>
+            </div>
+            <p class="text-center">© 2020 SBM Farming. All rights reserved.</p>
+            <p class="text-sm text-gray-400 mt-2 text-center font-semibold">Where Quality Gets A Name</p>
+            <p class="text-xs text-gray-500 mt-4 text-center">Eastern Cape, Queenstown (Komani) | Established 1 November 2020</p>
+        </div>
+    </footer>
+
+    <script>
+        function showPage(pageName) {
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            document.getElementById(pageName).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        function getFormData() {
+            return {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                livestock: document.getElementById('livestock').value,
+                quantity: document.getElementById('quantity').value,
+                location: document.getElementById('location').value,
+                deliveryDate: document.getElementById('deliveryDate').value,
+                message: document.getElementById('message').value
+            };
+        }
+
+        function validateForm(data) {
+            if (!data.name || !data.phone || !data.livestock || !data.quantity || !data.location) {
+                alert('Please fill in all required fields marked with *');
+                return false;
+            }
+            return true;
+        }
+
+        function clearForm() {
+            document.getElementById('name').value = '';
+            document.getElementById('phone').value = '';
+            document.getElementById('email').value = '';
+            document.getElementById('livestock').value = '';
+            document.getElementById('quantity').value = '';
+            document.getElementById('location').value = '';
+            document.getElementById('deliveryDate').value = '';
+            document.getElementById('message').value = '';
+        }
+
+        function submitViaWhatsApp() {
+            const data = getFormData();
+            if (!validateForm(data)) return;
+
+            const whatsappMessage = `🐐 *SBM FARMING - NEW ORDER REQUEST*
+
+*Customer Details:*
+Name: ${data.name}
+Phone: ${data.phone}
+Email: ${data.email || 'Not provided'}
+
+*Order Details:*
+Livestock: ${data.livestock}
+Quantity: ${data.quantity}
+Location: ${data.location}
+Delivery Date: ${data.deliveryDate || 'Not specified'}
+
+*Additional Info:*
+${data.message || 'None'}
+
+Please confirm this order. Thank you!`;
+
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            window.open(`https://wa.me/27672823838?text=${encodedMessage}`, '_blank');
+            
+            alert('✅ Opening WhatsApp! Your order details have been prepared. Click Send in WhatsApp to complete your order.');
+            clearForm();
+        }
+
+        function submitViaEmail() {
+            const data = getFormData();
+            if (!validateForm(data)) return;
+
+            const subject = encodeURIComponent(`SBM Farming Order: ${data.livestock} x${data.quantity}`);
+            const body = encodeURIComponent(`
+NEW ORDER REQUEST FROM SBM FARMING WEBSITE
+==========================================
+
+Customer Details:
+Name: ${data.name}
+Phone: ${data.phone}
+Email: ${data.email || 'Not provided'}
+
+Order Details:
+Livestock Type: ${data.livestock}
+Quantity: ${data.quantity}
+Delivery Location: ${data.location}
+Preferred Delivery Date: ${data.deliveryDate || 'Not specified'}
+
+Additional Information:
+${data.message || 'None'}
+
+==========================================
+Please contact me to confirm this order.
+
+Best regards,
+${data.name}
+            `);
+
+            window.location.href = `mailto:Soyamaben@icloud.com,Davidbosa23@gmail.com?subject=${subject}&body=${body}`;
+            
+            alert('✅ Opening your email client! Please click Send to submit your order.');
+            clearForm();
+        }
+    </script>
+</body>
+</html>
